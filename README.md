@@ -64,5 +64,5 @@ Short notes, visual cheat sheets and structured learning series about:
 
 - Telegram: [@Gopher_888](https://t.me/Gopher_888)
 - Telegram channel: [IT Section](https://t.me/itsectionbrilliant)
-- Habr: [My articles](https://habr.com/ru/users/DanielSyrov/)
+- Habr: [My articles](https://habr.com/ru/users/DanielSyrov/articles/)
 - Email: [daniel.syrov.05@gmail.com](mailto:daniel.syrov.05@gmail.com)
