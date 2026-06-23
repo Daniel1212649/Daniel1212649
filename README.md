@@ -59,6 +59,9 @@ Short notes, visual cheat sheets and structured learning series about:
 - infrastructure
 - distributed systems
 - developer tools
+## About me
+
+- [Personal Website](https://personal-website.daniel-syrov-05.workers.dev/) 
 
 ## Contact
 
