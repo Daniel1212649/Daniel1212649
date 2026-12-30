@@ -1,71 +1,40 @@
-# Hi, I'm Daniel Syrov
+# Hi, I'm Daniel 👋
 
-I'm a backend developer with experience working with microservices and
-microservice architectures.
+Backend developer exploring how reliable systems are built and run.
 
-I don't limit myself to one programming language. I see languages and frameworks
-as tools and enjoy exploring different approaches to solving engineering problems.
+I work with microservices, experiment across languages and turn what I learn into practical projects and articles.
 
-AI-assisted tools make it easier to explore new ecosystems, while strong
-engineering fundamentals remain essential for building reliable software.
+### 🔭 Current focus
 
-## What I'm working on
+`API design` · `Databases` · `Distributed systems` · `Observability` · `CI/CD`
 
-I'm currently strengthening the engineering foundation that will help me grow
-further as a developer:
+### 🧪 Developer Growth Lab
 
-- Linux and developer tooling
-- Git and collaborative workflows
-- API design and service communication
-- TCP, UDP, HTTP and TLS
-- REST, gRPC and WebSocket
-- Databases and transactions
-- Testing and code quality
-- Docker and CI/CD
-- Message brokers and caching
-- Authorization and security
-- Monitoring, logging and observability
-- Kubernetes and distributed systems
+A public learning space with hands-on exercises, experiments, notes and lessons learned.
 
-The goal is not to collect technologies, but to understand how they work,
-where they are useful and how they behave in production.
+[Explore the lab →](https://github.com/Daniel1212649/it-section-dev-lab)
 
-## Developer Growth Lab
+### ✍️ Writing & learning
 
-I'm building a public learning repository where theory is supported by practice.
+I share backend notes, visual cheat sheets and learning series in [IT Section](https://t.me/itsectionbrilliant) and on [Habr](https://habr.com/ru/users/DanielSyrov/articles/).
 
-The repository contains:
+<details>
+<summary>More about what I'm exploring</summary>
+<br>
 
-- practical assignments
-- incremental commits
-- architecture and API experiments
-- implementation notes
-- mistakes and conclusions
-- materials related to my articles
+- Linux, Git and developer tooling
+- REST, gRPC, WebSocket and networking
+- Databases, transactions, caching and message brokers
+- Testing, security and observability
+- Docker, Kubernetes and distributed systems
 
-[Explore the Developer Growth Lab](https://github.com/Daniel1212649/it-section-dev-lab)
+I care less about collecting technologies and more about understanding when and how to use them.
 
-## Writing
+</details>
 
-I share the topics I'm studying, testing and applying in practice.
+### 🤝 Let's connect
 
-### IT Section
-
-Short notes, visual cheat sheets and structured learning series about:
-
-- backend development
-- APIs and networking
-- databases
-- infrastructure
-- distributed systems
-- developer tools
-## About me
-
-- [Personal Website](https://personal-website.daniel-syrov-05.workers.dev/) 
-
-## Contact
-
-- Telegram: [@Gopher_888](https://t.me/Gopher_888)
-- Telegram channel: [IT Section](https://t.me/itsectionbrilliant)
-- Habr: [My articles](https://habr.com/ru/users/DanielSyrov/articles/)
-- Email: [daniel.syrov.05@gmail.com](mailto:daniel.syrov.05@gmail.com)
+[![Website](https://img.shields.io/badge/Website-24292e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://personal-website.daniel-syrov-05.workers.dev/)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Gopher_888)
+[![Habr](https://img.shields.io/badge/Habr-65A3BE?style=for-the-badge&logo=habr&logoColor=white)](https://habr.com/ru/users/DanielSyrov/articles/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daniel.syrov.05@gmail.com)
